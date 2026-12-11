@@ -1,5 +1,4 @@
 ## To-Do List App
----
 
 ## Overview
 
