@@ -1,10 +1,4 @@
-# Project 03: To-Do List App
-
-**Track:** App Development  
-**Level:** Beginner  
-**Estimated Time:** ~5 hours  
-**Program:** InternCircle
-
+## To-Do List App
 ---
 
 ## Overview
